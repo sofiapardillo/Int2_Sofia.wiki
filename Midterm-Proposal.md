@@ -6,7 +6,7 @@ Materials:
 LEDs, arduino, sound sensor, wires, tubing/wire/doles(other sculptural materials)
 
 Calendar:  
-Feb 23: everything ordered, initial code  
+Feb 23: everything ordered, initial code, prototype  
 Feb 28: Assembly and coding  
 Mar 2: Assembly and coding  
 Mar 7: Final testing/experimenting  
