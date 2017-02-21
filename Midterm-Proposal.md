@@ -1,4 +1,4 @@
-For my project I plan to create a structure that seems forgiven yet organic. The sculpture will be built out of something opaque enough to hide the tech, but translucent enough to let the lights glow through. The inside will have an array of multiple cool colored and white LEDs. These lights will react to the volume of the audience, "responding" to their noise level. The glowing will not just be linear but pulsing in the way an organism would.
+For my project I plan to create a structure that seems foreign yet organic. The sculpture will be built out of something opaque enough to hide the tech, but translucent enough to let the lights glow through. The inside will have an array of multiple cool colored and white LEDs. These lights will react to the volume of the audience, "responding" to their noise level. The glowing will not just be linear but pulsing in the way an organism would. I want to create a larger scale amoeba-like organism that can subtlety interact with the viewers.
 
 ![](http://68.media.tumblr.com/1b289ed22c535dbc66f694f89db1e590/tumblr_olqn1yW7db1v0kdaso1_1280.jpg)
 
